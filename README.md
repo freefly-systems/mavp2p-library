@@ -1,3 +1,8 @@
+> Fork of [`bluenviron/mavp2p`](https://github.com/bluenviron/mavp2p) extended for use as a Go library in addition to the original CLI. The `bridge/` package exports cgo symbols for embedding the router into other applications.
+>
+> The original mavp2p documentation follows.
+
+---
 
 # mavp2p
 
